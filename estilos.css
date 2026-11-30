@@ -1,0 +1,445 @@
+@charset "UTF-8";
+/* Importación de tipografías desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;1,800&family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/* Estilos generales del cuerpo de la página */
+body {
+	font-family: 'Poppins', 'Trebuchet MS', Verdana, sans-serif;
+	background: linear-gradient(135deg, #DCEBFA 0%, #F0F6FC 100%);
+	margin: 0;
+	padding: 20px 0;
+	color: #1E293B;
+}
+
+/* Contenedor principal centrado  */
+.container {
+	background-color: #FFFFFF;
+	width: 92%;
+	max-width: 1120px;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 14px;
+	overflow: hidden;
+	box-shadow: 0 10px 28px rgba(10, 34, 64, 0.18);
+}
+
+/* ==========================================================================
+   1. ENCABEZADO Y MENÚ DE NAVEGACIÓN (LISTAS Y CSS)
+   ========================================================================== */
+.primary_header {
+	width: 100%;
+	background: linear-gradient(90deg, #071933 0%, #113A70 60%, #174E96 100%);
+	padding-top: 26px;
+	padding-bottom: 22px;
+	border-bottom: 5px solid #FF5400;
+}
+
+.title {
+	font-family: 'Montserrat', 'Trebuchet MS', sans-serif;
+	font-weight: 800;
+	font-style: italic;
+	color: #FFFFFF;
+	text-align: center;
+	letter-spacing: 3px;
+	margin: 0;
+	font-size: 38px;
+	text-transform: uppercase;
+	text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.35);
+}
+
+.subtitle {
+	color: #FFBE0B;
+	text-align: center;
+	margin: 8px 0 0 0;
+	font-size: 15px;
+	font-weight: 500;
+	letter-spacing: 0.8px;
+}
+
+/* Barra de menú hecha con listas <ul> y <li>  */
+.secondary_header {
+	width: 100%;
+	background-color: #0E2B52;
+	padding-top: 12px;
+	padding-bottom: 12px;
+}
+
+.secondary_header ul {
+	margin: 0;
+	padding: 0;
+	list-style-type: none; /* Quita las viñetas de la lista */
+	text-align: center;
+}
+
+.secondary_header ul li {
+	display: inline-block; /* Pone los elementos del menú en horizontal */
+	margin-left: 12px;
+	margin-right: 12px;
+}
+
+.secondary_header ul li a {
+	font-family: 'Montserrat', sans-serif;
+	color: #FFFFFF;
+	text-decoration: none;
+	font-weight: 700;
+	font-size: 14.5px;
+	letter-spacing: 1px;
+	padding: 9px 20px;
+	border-radius: 25px;
+	display: inline-block;
+	transition: all 0.28s ease;
+}
+
+/* Efecto hover y página activa en el menú (Regla de Repetición y Contraste) */
+.secondary_header ul li a:hover,
+.secondary_header ul li a.activo {
+	background: linear-gradient(90deg, #FF5400, #FF8500);
+	color: #FFFFFF;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 10px rgba(255, 84, 0, 0.4);
+}
+
+/* ==========================================================================
+   2. CONTENIDO GENERAL Y BLOQUES DE INFORMACIÓN
+   ========================================================================== */
+.contenido_principal {
+	padding: 30px 40px;
+}
+
+.banner_inicio {
+	text-align: center;
+	margin-bottom: 28px;
+}
+
+.banner_inicio img {
+	width: 100%;
+	max-width: 850px;
+	height: auto;
+	border-radius: 14px;
+	box-shadow: 0 6px 18px rgba(10, 34, 64, 0.16);
+}
+
+.titulo_seccion {
+	font-family: 'Montserrat', sans-serif;
+	font-weight: 800;
+	color: #0A2240;
+	text-align: center;
+	font-size: 26px;
+	margin-bottom: 6px;
+}
+
+.subtitulo_seccion {
+	text-align: center;
+	color: #475569;
+	margin-top: 0;
+	margin-bottom: 26px;
+	font-size: 14.5px;
+}
+
+/* Tarjetas de categorías en la página principal */
+.row {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	margin-top: 20px;
+}
+
+.columns {
+	width: 23%;
+	background: linear-gradient(180deg, #F8FBFF 0%, #EDF5FF 100%);
+	border: 1px solid #D0E2F5;
+	border-top: 5px solid #FF5400;
+	border-radius: 12px;
+	padding: 18px 15px;
+	box-sizing: border-box;
+	text-align: center;
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Efecto dinámico al pasar el cursor por las tarjetas */
+.columns:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 18px rgba(0, 168, 232, 0.2);
+	border-top-color: #00A8E8;
+}
+
+.columns h4 {
+	font-family: 'Montserrat', sans-serif;
+	color: #0A2240;
+	margin-top: 4px;
+	margin-bottom: 10px;
+	font-size: 16.5px;
+}
+
+.columns p {
+	font-size: 13.5px;
+	line-height: 1.55;
+	color: #334155;
+}
+
+/* ===========================
+   3. SECCIÓN QUIÉNES SOMOS 
+   =========================== */
+.seccion_nosotros {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 30px;
+	margin-top: 10px;
+}
+
+.left_article {
+	flex: 1;
+	min-width: 280px;
+}
+
+.left_article h2 {
+	font-family: 'Montserrat', sans-serif;
+	font-weight: 800;
+	color: #0A2240;
+	border-left: 6px solid #FF5400;
+	padding-left: 14px;
+	margin-top: 0;
+	font-size: 25px;
+}
+
+.left_article p {
+	line-height: 1.7;
+	text-align: justify;
+	margin-bottom: 14px;
+	font-size: 14.5px;
+}
+
+.right_article {
+	flex: 1;
+	min-width: 280px;
+	text-align: center;
+}
+
+.right_article img {
+	width: 100%;
+	max-width: 430px;
+	height: auto;
+	border-radius: 14px;
+	box-shadow: 0 6px 18px rgba(10, 34, 64, 0.18);
+}
+
+.caja_mision {
+	background: linear-gradient(90deg, #F0F7FF 0%, #FFF7ED 100%);
+	border-left: 5px solid #00A8E8;
+	padding: 16px 20px;
+	margin-top: 20px;
+	border-radius: 0 10px 10px 0;
+}
+
+/* ==========================================================================
+   4. TABLA DE PRODUCTOS 
+   ========================================================================== */
+/* Tabla sin bordes visibles */
+.tabla_productos {
+	width: 100%;
+	border-collapse: collapse;
+	border: none;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.tabla_productos th {
+	font-family: 'Montserrat', sans-serif;
+	background: linear-gradient(90deg, #0A2240, #15427A);
+	color: #FFFFFF;
+	padding: 15px;
+	text-align: left;
+	font-size: 15px;
+	border: none;
+}
+
+.tabla_productos td {
+	padding: 15px;
+	border: none; /* Sin borde */
+	vertical-align: middle;
+	transition: background-color 0.25s ease;
+	font-size: 14px;
+}
+
+/* Filas alternas suaves para mejorar la lectura */
+.tabla_productos tbody tr:nth-child(even) {
+	background-color: #F4F9FF;
+}
+
+/* Cambio de color al pasar el mouse */
+.tabla_productos tbody tr:hover {
+	background-color: #FFE5D4; 
+}
+
+.tabla_productos td:hover {
+	background-color: #FFCEB0;
+}
+
+.img_producto {
+	width: 185px;
+	height: 135px;
+	border-radius: 10px;
+	cursor: pointer;
+	display: block;
+	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.precio {
+	font-family: 'Montserrat', sans-serif;
+	font-weight: 800;
+	color: #E04800;
+	font-size: 17px;
+	white-space: nowrap;
+}
+
+/* ==========================================================================
+   5. FORMULARIO DE CONTÁCTANOS Y BOTONES CON CONTRASTE
+   ========================================================================== */
+.contenedor_formulario {
+	max-width: 630px;
+	margin: 0 auto;
+	background: linear-gradient(180deg, #F4F9FF 0%, #EBF3FC 100%);
+	padding: 28px 34px;
+	border-radius: 14px;
+	border-top: 6px solid #FF5400;
+	box-shadow: 0 4px 14px rgba(10, 34, 64, 0.08);
+}
+
+.grupo_campo {
+	margin-bottom: 18px;
+}
+
+.grupo_campo label {
+	display: block;
+	font-weight: 600;
+	color: #0A2240;
+	margin-bottom: 6px;
+	font-size: 14.5px;
+}
+
+.grupo_campo input[type="text"],
+.grupo_campo input[type="tel"],
+.grupo_campo input[type="email"],
+.grupo_campo input[type="number"],
+.grupo_campo select {
+	font-family: 'Poppins', sans-serif;
+	width: 100%;
+	padding: 11px 14px;
+	border: 1.5px solid #CBD5E1;
+	border-radius: 8px;
+	font-size: 14px;
+	box-sizing: border-box;
+	background-color: #FFFFFF;
+	transition: border-color 0.25s ease;
+}
+
+.grupo_campo input:focus,
+.grupo_campo select:focus {
+	outline: none;
+	border-color: #FF5400;
+}
+
+.opciones_pago {
+	background-color: #FFFFFF;
+	padding: 12px 15px;
+	border-radius: 8px;
+	border: 1.5px solid #CBD5E1;
+}
+
+.opciones_pago label {
+	display: inline-block;
+	font-weight: 500;
+	margin-right: 20px;
+	margin-bottom: 0;
+	cursor: pointer;
+}
+
+/* Botones de envío y borrado con colores distintos y alto contraste */
+.botones_form {
+	margin-top: 24px;
+	text-align: center;
+}
+
+.btn_enviar {
+	font-family: 'Montserrat', sans-serif;
+	background: linear-gradient(90deg, #FF5400, #FF8500); /* Fondo naranja vivo */
+	color: #FFFFFF; /* Letras blancas de alto contraste */
+	border: none;
+	padding: 13px 30px;
+	font-size: 15px;
+	font-weight: 700;
+	border-radius: 25px;
+	cursor: pointer;
+	margin-right: 12px;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn_enviar:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 5px 14px rgba(255, 84, 0, 0.4);
+}
+
+.btn_borrar {
+	font-family: 'Montserrat', sans-serif;
+	background-color: #0A2240; /* Fondo azul oscuro diferente al de envío */
+	color: #FFFFFF; /* Letras claras */
+	border: none;
+	padding: 13px 30px;
+	font-size: 15px;
+	font-weight: 700;
+	border-radius: 25px;
+	cursor: pointer;
+	transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn_borrar:hover {
+	background-color: #174680;
+	transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   6. PIE DE PÁGINA 
+   ========================================================================== */
+.footer {
+	background: linear-gradient(90deg, #071933 0%, #0E2B52 100%);
+	color: #FFFFFF;
+	text-align: center;
+	padding: 22px 18px;
+	border-top: 5px solid #FF5400;
+	margin-top: 25px;
+}
+
+.footer p {
+	margin: 5px 0;
+	font-size: 13.5px;
+}
+
+.footer .equipo {
+	color: #FFBE0B;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+/* ==========================================================================
+   ADAPTACIÓN RESPONSIVA PARA CELULARES Y TABLETS
+   ========================================================================== */
+@media (max-width: 768px) {
+	body {
+		padding: 0;
+	}
+	.container {
+		width: 100%;
+		border-radius: 0;
+	}
+	.columns {
+		width: 100%;
+		margin-bottom: 15px;
+	}
+	.secondary_header ul li {
+		display: block;
+		margin: 6px 0;
+	}
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+  <rect width="220" height="160" rx="12" fill="#0A2240"/>
+  <path d="M38 68 Q74 46 110 68 T182 68" fill="none" stroke="#38BDF8" stroke-width="6"/>
+  <path d="M38 92 Q74 70 110 92 T182 92" fill="none" stroke="#FF5400" stroke-width="6"/>
+  <text x="110" y="143" font-family="Trebuchet MS, sans-serif" font-size="12.5" font-weight="bold" fill="#FFBE0B" text-anchor="middle">Lentes Antiempañante UV</text>
+</svg>

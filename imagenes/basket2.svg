@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+  <rect width="220" height="160" rx="12" fill="#0A2240"/>
+  <rect x="75" y="32" width="70" height="48" rx="4" fill="#FFFFFF" stroke="#FF5400" stroke-width="4"/>
+  <ellipse cx="110" cy="80" rx="22" ry="6" fill="none" stroke="#FF5400" stroke-width="4"/>
+  <path d="M92 82 L98 110 L122 110 L128 82" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <text x="110" y="143" font-family="Trebuchet MS, sans-serif" font-size="12.5" font-weight="bold" fill="#FFBE0B" text-anchor="middle">Caucho de Alto Agarre</text>
+</svg>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Amigo Sports - Contáctanos</title>
+<link href="estilos.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="container">
+  
+  <!-- Encabezado con el nombre de la empresa -->
+  <header>
+    <div class="primary_header">
+      <h1 class="title">El Amigo Sports</h1>
+      <p class="subtitle">Realiza tu pedido o cotización en línea</p>
+    </div>
+    
+    <!-- Menú de navegación -->
+    <nav class="secondary_header" id="menu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="quienes_somos.html">QUIÉNES SOMOS</a></li>
+        <li><a href="productos.html">PRODUCTOS</a></li>
+        <li><a href="contactanos.html" class="activo">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección del formulario de contacto y pedidos -->
+  <section class="contenido_principal">
+    <h2 class="titulo_seccion">Formulario de Pedido y Contacto</h2>
+    <p class="subtitulo_seccion">Completa tus datos y nos comunicaremos contigo para confirmar tu compra.</p>
+
+    <div class="contenedor_formulario">
+      <!-- Formulario HTML estilizado con CSS -->
+      <form action="#" method="post" onsubmit="alert('¡Gracias por contactar a El Amigo Sports! Tu solicitud fue enviada.'); return false;">
+        
+        <!-- Campo: Nombre del cliente -->
+        <div class="grupo_campo">
+          <label for="nombre">Nombre del cliente:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo" required>
+        </div>
+
+        <!-- Campo: Celular -->
+        <div class="grupo_campo">
+          <label for="celular">Celular:</label>
+          <input type="tel" id="celular" name="celular" placeholder="Ej. 443 123 4567" required>
+        </div>
+
+        <!-- Campo: Mail -->
+        <div class="grupo_campo">
+          <label for="mail">Mail:</label>
+          <input type="email" id="mail" name="mail" placeholder="correo@ejemplo.com" required>
+        </div>
+
+        <!-- Campo: Tipo de servicio o producto -->
+        <div class="grupo_campo">
+          <label for="producto">Tipo de producto deportivo:</label>
+          <select id="producto" name="producto" required>
+            <option value="">-- Selecciona un producto --</option>
+            <option value="balon_futbol">Balón de Fútbol Pro Match #5 ($480.00)</option>
+            <option value="guantes_gym">Guantes de Gimnasio Grip Pro ($320.00)</option>
+            <option value="casco_ciclismo">Casco de Ciclismo Aerodinámico ($750.00)</option>
+            <option value="balon_basket">Balón de Básquetbol Grip #7 ($430.00)</option>
+            <option value="kit_natacion">Kit de Natación HydroVision ($290.00)</option>
+            <option value="maleta_titan">Maleta Deportiva Titan 45L ($620.00)</option>
+          </select>
+        </div>
+
+        <!-- Campo: Cantidad -->
+        <div class="grupo_campo">
+          <label for="cantidad">Cantidad:</label>
+          <input type="number" id="cantidad" name="cantidad" min="1" max="100" value="1" required>
+        </div>
+
+        <!-- Campo: Forma de pago (tarjeta, depósito, pago en Oxxo) -->
+        <div class="grupo_campo">
+          <label>Forma de pago:</label>
+          <div class="opciones_pago">
+            <label><input type="radio" name="pago" value="tarjeta" required> Tarjeta</label>
+            <label><input type="radio" name="pago" value="deposito"> Depósito</label>
+            <label><input type="radio" name="pago" value="oxxo"> Pago en Oxxo</label>
+          </div>
+        </div>
+
+        <!-- Botones de envío y borrado con diferente color y alto contraste -->
+        <div class="botones_form">
+          <button type="submit" class="btn_enviar">Enviar Pedido</button>
+          <button type="reset" class="btn_borrar">Borrar Datos</button>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- Pie de página con el nombre de los 4 desarrolladores -->
+  <footer class="footer">
+    <p>&copy; 2026 <strong>El Amigo Sports</strong> - Todos los derechos reservados.</p>
+    <p class="equipo">Desarrollado por: Eduardo Antonio Cordova Fuentes | Mauricio Abiel Montaño Garcia | Janeth Iridani Pascual Crisostomo | Nestor Alejandro Gonzalez Sanchez</p>
+  </footer>
+
+</div>
+</body>
+</html>

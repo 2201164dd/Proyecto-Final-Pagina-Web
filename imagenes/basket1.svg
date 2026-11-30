@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+  <rect width="220" height="160" rx="12" fill="#E8F3FF"/>
+  <circle cx="110" cy="70" r="45" fill="#FF5400" stroke="#0A2240" stroke-width="3.5"/>
+  <line x1="65" y1="70" x2="155" y2="70" stroke="#0A2240" stroke-width="3"/>
+  <line x1="110" y1="25" x2="110" y2="115" stroke="#0A2240" stroke-width="3"/>
+  <path d="M80 36 Q110 70 80 104" fill="none" stroke="#0A2240" stroke-width="3"/>
+  <path d="M140 36 Q110 70 140 104" fill="none" stroke="#0A2240" stroke-width="3"/>
+  <text x="110" y="143" font-family="Trebuchet MS, sans-serif" font-size="13.5" font-weight="bold" fill="#0A2240" text-anchor="middle">Balón Básquetbol Grip #7</text>
+</svg>

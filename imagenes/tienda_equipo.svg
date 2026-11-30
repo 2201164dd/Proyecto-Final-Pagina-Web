@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="290" viewBox="0 0 430 290">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A2240"/>
+      <stop offset="100%" stop-color="#174680"/>
+    </linearGradient>
+  </defs>
+  <rect width="430" height="290" rx="14" fill="url(#cardGrad)"/>
+  <polygon points="310,0 430,0 430,140" fill="#FF5400" opacity="0.3"/>
+  <rect x="18" y="18" width="394" height="254" rx="10" fill="none" stroke="#FF7B00" stroke-width="3"/>
+  <circle cx="115" cy="115" r="40" fill="#FF5400"/>
+  <path d="M96 115 L110 130 L136 98" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="275" y="105" font-family="Trebuchet MS, sans-serif" font-size="24" font-weight="bold" font-style="italic" fill="#FFFFFF" text-anchor="middle">100% PASIÓN</text>
+  <text x="275" y="135" font-family="Trebuchet MS, sans-serif" font-size="20" font-weight="bold" fill="#FFBE0B" text-anchor="middle">DEPORTIVA</text>
+  <text x="215" y="195" font-family="Verdana, sans-serif" font-size="13.5" fill="#E0F2FE" text-anchor="middle">Accesorios resistentes para cada disciplina</text>
+  <text x="215" y="222" font-family="Verdana, sans-serif" font-size="13.5" fill="#38BDF8" font-weight="bold" text-anchor="middle">Envíos a todo México • Morelia, Mich.</text>
+</svg>

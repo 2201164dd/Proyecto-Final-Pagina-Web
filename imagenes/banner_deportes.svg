@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071933"/>
+      <stop offset="55%" stop-color="#113A70"/>
+      <stop offset="100%" stop-color="#00A8E8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF5400"/>
+      <stop offset="100%" stop-color="#FF9E00"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="330" rx="16" fill="url(#bg)"/>
+  <!-- Franjas dinámicas deportivas -->
+  <polygon points="580,0 640,0 510,330 450,330" fill="#FF5400" opacity="0.22"/>
+  <polygon points="660,0 710,0 580,330 530,330" fill="#00E5FF" opacity="0.18"/>
+  <circle cx="715" cy="165" r="105" fill="#FF6B00" opacity="0.25"/>
+  <circle cx="715" cy="165" r="70" fill="none" stroke="#FF9E00" stroke-width="5" stroke-dasharray="18,10"/>
+  
+  <text x="52" y="105" font-family="Trebuchet MS, Impact, sans-serif" font-size="44" font-weight="bold" font-style="italic" fill="#FFFFFF" letter-spacing="2">EL AMIGO SPORTS</text>
+  <rect x="52" y="122" width="380" height="6" rx="3" fill="url(#accent)"/>
+  <text x="52" y="162" font-family="Verdana, sans-serif" font-size="19" fill="#FFBE0B" font-weight="bold">¡EQUÍPATE CON ENERGÍA Y ESTILO!</text>
+  <text x="52" y="198" font-family="Verdana, sans-serif" font-size="15" fill="#E6F4FF">Fútbol • Básquetbol • Gimnasio • Ciclismo • Natación • Running</text>
+  
+  <rect x="52" y="228" width="235" height="46" rx="23" fill="url(#accent)"/>
+  <text x="169" y="256" font-family="Trebuchet MS, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">RENDIMIENTO SIN LÍMITES</text>
+</svg>

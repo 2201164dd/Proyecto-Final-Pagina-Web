@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Amigo Sports - Productos</title>
+<link href="estilos.css" rel="stylesheet" type="text/css">
+
+<!-- Sustitución de imagen (Rollover) -->
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+</head>
+<body>
+<div class="container">
+  
+  <!-- Encabezado con el nombre de la empresa -->
+  <header>
+    <div class="primary_header">
+      <h1 class="title">El Amigo Sports</h1>
+      <p class="subtitle">Catálogo de Accesorios Deportivos</p>
+    </div>
+    
+    <!-- Menú de navegación -->
+    <nav class="secondary_header" id="menu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="quienes_somos.html">QUIÉNES SOMOS</a></li>
+        <li><a href="productos.html" class="activo">PRODUCTOS</a></li>
+        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección del catálogo con tabla sin borde -->
+  <section class="contenido_principal">
+    <h2 class="titulo_seccion">Nuestros Productos Destacados</h2>
+    <p class="subtitulo_seccion">Pasa el cursor sobre las imágenes para ver las características técnicas de cada accesorio.</p>
+
+    <!-- Tabla sin bordecon efecto hover en filas y celdas -->
+    <table class="tabla_productos" border="0" cellpadding="0" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Descripción</th>
+          <th>Precio</th>
+          <th>Vista Previa (Sustitución)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Producto 1 -->
+        <tr>
+          <td><strong>Balón de Fútbol Pro Match #5</strong></td>
+          <td>Balón oficial tamaño 5 con cubierta sintética texturizada y cámara de butilo para mayor retención de aire en pasto natural o sintético.</td>
+          <td class="precio">$480.00 MXN</td>
+          <td>
+            <img src="imagenes/balon1.svg" alt="Balón de Fútbol Pro Match" name="imgProd1" id="imgProd1" class="img_producto"
+                 onmouseover="MM_swapImage('imgProd1','','imagenes/balon2.svg',1)" onmouseout="MM_swapImgRestore()">
+          </td>
+        </tr>
+
+        <!-- Producto 2 -->
+        <tr>
+          <td><strong>Guantes de Gimnasio Grip Pro</strong></td>
+          <td>Par de guantes transpirables con palma acolchada antiderrapante y cinta elástica para proteger la muñeca durante el levantamiento de pesas.</td>
+          <td class="precio">$320.00 MXN</td>
+          <td>
+            <img src="imagenes/guantes1.svg" alt="Guantes de Gimnasio" name="imgProd2" id="imgProd2" class="img_producto"
+                 onmouseover="MM_swapImage('imgProd2','','imagenes/guantes2.svg',1)" onmouseout="MM_swapImgRestore()">
+          </td>
+        </tr>
+
+        <!-- Producto 3 -->
+        <tr>
+          <td><strong>Casco de Ciclismo Aerodinámico</strong></td>
+          <td>Casco ultraligero fabricado en policarbonato resistente a impactos, con 18 ventilaciones y perilla trasera de ajuste rápido.</td>
+          <td class="precio">$750.00 MXN</td>
+          <td>
+            <img src="imagenes/casco1.svg" alt="Casco de Ciclismo" name="imgProd3" id="imgProd3" class="img_producto"
+                 onmouseover="MM_swapImage('imgProd3','','imagenes/casco2.svg',1)" onmouseout="MM_swapImgRestore()">
+          </td>
+        </tr>
+
+        <!-- Producto 4 -->
+        <tr>
+          <td><strong>Balón de Básquetbol Grip #7</strong></td>
+          <td>Balón de caucho compuesto de alta durabilidad con canales profundos para mejor control de bote en duela o cancha exterior.</td>
+          <td class="precio">$430.00 MXN</td>
+          <td>
+            <img src="imagenes/basket1.svg" alt="Balón de Básquetbol" name="imgProd4" id="imgProd4" class="img_producto"
+                 onmouseover="MM_swapImage('imgProd4','','imagenes/basket2.svg',1)" onmouseout="MM_swapImgRestore()">
+          </td>
+        </tr>
+
+        <!-- Producto 5 -->
+        <tr>
+          <td><strong>Kit de Natación HydroVision</strong></td>
+          <td>Incluye goggles ergonómicos con tratamiento antiempañante, protección UV y puente nasal intercambiable de silicón suave.</td>
+          <td class="precio">$290.00 MXN</td>
+          <td>
+            <img src="imagenes/natacion1.svg" alt="Kit de Natación" name="imgProd5" id="imgProd5" class="img_producto"
+                 onmouseover="MM_swapImage('imgProd5','','imagenes/natacion2.svg',1)" onmouseout="MM_swapImgRestore()">
+          </td>
+        </tr>
+
+        <!-- Producto 6 -->
+        <tr>
+          <td><strong>Maleta Deportiva Titan 45L</strong></td>
+          <td>Mochila tipo duffel resistente al agua con compartimento lateral ventilado para calzado deportivo y correa acolchada ajustable.</td>
+          <td class="precio">$620.00 MXN</td>
+          <td>
+            <img src="imagenes/mochila1.svg" alt="Maleta Deportiva Titan" name="imgProd6" id="imgProd6" class="img_producto"
+                 onmouseover="MM_swapImage('imgProd6','','imagenes/mochila2.svg',1)" onmouseout="MM_swapImgRestore()">
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Pie de página con el nombre de los 4 desarrolladores -->
+  <footer class="footer">
+    <p>&copy; 2026 <strong>El Amigo Sports</strong> - Todos los derechos reservados.</p>
+    <p class="equipo">Desarrollado por: Eduardo Antonio Cordova Fuentes | Mauricio Abiel Montaño Garcia | Janeth Iridani Pascual Crisostomo | Nestor Alejandro Gonzalez Sanchez</p>
+  </footer>
+
+</div>
+</body>
+</html>

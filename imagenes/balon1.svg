@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+  <rect width="220" height="160" rx="12" fill="#E8F3FF"/>
+  <circle cx="110" cy="70" r="46" fill="#FFFFFF" stroke="#0A2240" stroke-width="4"/>
+  <polygon points="110,46 128,59 121,80 99,80 92,59" fill="#FF5400"/>
+  <line x1="110" y1="46" x2="110" y2="24" stroke="#0A2240" stroke-width="3.5"/>
+  <line x1="128" y1="59" x2="152" y2="52" stroke="#0A2240" stroke-width="3.5"/>
+  <line x1="121" y1="80" x2="138" y2="104" stroke="#0A2240" stroke-width="3.5"/>
+  <line x1="99" y1="80" x2="82" y2="104" stroke="#0A2240" stroke-width="3.5"/>
+  <line x1="92" y1="59" x2="68" y2="52" stroke="#0A2240" stroke-width="3.5"/>
+  <text x="110" y="143" font-family="Trebuchet MS, sans-serif" font-size="13.5" font-weight="bold" fill="#0A2240" text-anchor="middle">Balón Pro Match #5</text>
+</svg>

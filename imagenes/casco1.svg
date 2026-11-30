@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+  <rect width="220" height="160" rx="12" fill="#E8F3FF"/>
+  <path d="M52 92 C52 44, 168 44, 168 92 Z" fill="#FF5400"/>
+  <path d="M52 92 L168 92 L154 105 L66 105 Z" fill="#0A2240"/>
+  <rect x="82" y="60" width="20" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="118" y="60" width="20" height="8" rx="4" fill="#FFFFFF"/>
+  <text x="110" y="143" font-family="Trebuchet MS, sans-serif" font-size="13.5" font-weight="bold" fill="#0A2240" text-anchor="middle">Casco Ciclismo Aero</text>
+</svg>
